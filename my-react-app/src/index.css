@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body{
+  margin: 0;
+}
+
+#root {
+  max-width: 680px;
+}
+
+.bg-ocklch{
+  background-color: oklch(75.5% 0.169 237.323);
+}
+
+.round-box{
+  border-radius: 15px;
+}
+/* background gradient similar to screenshot */
+.bg-sign-gradient {
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(30,50,70,0.12), transparent 8%),
+  radial-gradient(800px 400px at 90% 80%, rgba(120,60,170,0.08), transparent 6%),
+  linear-gradient(180deg, #091124 0%, #151228 40%, #0b0f18 100%);
+}
+
+.custom-textfield::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+  transform: translateY(-3px);
+  padding-left: 4px;
+}
+
+.bg-auth {
+  background:
+          radial-gradient(720px 480px at 15% 5%, rgba(67, 140, 255, 0.13), transparent 80%),
+          radial-gradient(800px 480px at 90% 85%, rgba(155, 72, 255, 0.13), transparent 90%),
+          linear-gradient(180deg, #0f1424 0%, #101125 40%, #070a11 100%);
+}
+
+/* frosted input */
+.bg-glass {
+  background: rgba(255,255,255,0.03);
+  box-shadow: inset 0 6px 14px rgba(0,0,0,0.6);
+}
+
+/* button gradient and shadow */
+.bg-sign-btn-gradient {
+  background: linear-gradient(180deg, #4aa0ff 0%, #2b7cff 100%);
+}
+
+/* nice elevated button shadow */
+.shadow-sign-btn {
+  box-shadow: 0 8px 20px rgba(43,124,255,0.18), inset 0 -4px 8px rgba(0,0,0,0.18);
+}
+
+/* reduce outline for inputs but keep accessible focus */
+input:focus {
+  outline: none;
+}
+
+/* smaller devices: ensure a comfortable max width */
+@media (max-width: 420px) {
+  { max-width: 92vw; }
+}
