@@ -8,7 +8,7 @@ interface TextFieldProps {
     onChange: (e: React.ChangeEvent<HTMLInputElement>) => void;
     required?: boolean;
     width?: string;
-    showPasswordToggle?: boolean; // New prop to enable password toggle
+    showPasswordToggle?: boolean;
 }
 
 export const TextField: React.FC<TextFieldProps> = ({
@@ -22,7 +22,6 @@ export const TextField: React.FC<TextFieldProps> = ({
                                                     }) => {
     const [showPassword, setShowPassword] = useState(false);
 
-    // Determine actual input type
     const inputType = showPasswordToggle && type === "password"
         ? (showPassword ? "text" : "password")
         : type;

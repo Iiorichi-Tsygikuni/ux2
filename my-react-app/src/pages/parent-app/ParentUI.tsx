@@ -8,7 +8,6 @@ export const ParentUI: React.FC = () => {
     const [activeTab, setActiveTab] = useState('children');
 
     const renderContent = () => {
-        //const navigate = useNavigate();
         switch (activeTab) {
             case 'announcements':
                 return (
@@ -21,9 +20,6 @@ export const ParentUI: React.FC = () => {
             case 'children':
                 return (
                     <Children/>
-                    /*<div className="flex-1 flex items-center justify-center">
-                        <p className="text-white text-2xl">Children Page - Coming Soon</p>
-                    </div>*/
                 );
             case 'security':
                 return (

@@ -28,7 +28,6 @@ export const Verify: React.FC = () => {
 
     const handleKeyDown = (index: number, e: React.KeyboardEvent<HTMLInputElement>) => {
         if (e.key === 'Backspace' && !code[index] && index > 0) {
-            // Focus previous input on backspace if current is empty
             inputRefs.current[index - 1]?.focus();
         }
     };
@@ -49,7 +48,6 @@ export const Verify: React.FC = () => {
         });
         setCode(newCode);
 
-        // Focus last filled input
         const lastIndex = Math.min(pastedData.length, 5);
         inputRefs.current[lastIndex]?.focus();
     };
@@ -68,7 +66,6 @@ export const Verify: React.FC = () => {
             if(secret_code === verificationCode) {
                 navigate('/signin');
             }
-            // Handle navigation or verification logic
         }, 1500);
     };
 

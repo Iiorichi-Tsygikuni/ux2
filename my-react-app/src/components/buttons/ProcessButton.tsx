@@ -6,8 +6,8 @@ interface ProcessButtonProps {
     type?: 'button' | 'submit' | 'reset';
     disabled?: boolean;
     loading?: boolean;
-    height?: string; // e.g., "56px", "60px"
-    top?: number; // e.g., "8", "12", "mt-8", "50px"
+    height?: string;
+    top?: number;
 }
 
 export const ProcessButton: React.FC<ProcessButtonProps> = ({
@@ -16,8 +16,8 @@ export const ProcessButton: React.FC<ProcessButtonProps> = ({
                                                                 type = 'button',
                                                                 disabled = false,
                                                                 loading = false,
-                                                                height = '56px', // default height in pixels
-                                                                top = '32px', // default top margin (mt-8 = 32px)
+                                                                height = '56px',
+                                                                top = '32px',
                                                             }) => {
     return (
         <button

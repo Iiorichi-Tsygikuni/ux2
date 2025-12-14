@@ -1,8 +1,5 @@
-/*import React from "react";*/
 import { Routes, Route } from "react-router-dom";
 import SignIn from "./pages/SignIn";
-/*import SignUp from "./pages/SignUp";
-import Dashboard from "./pages/Dashboard";*/
 import { AuthProvider } from "./auth/AuthProvider";
 import WhoAreYou from "./pages/WhoAreYou.tsx";
 import {User,Baby} from "lucide-react";
@@ -13,7 +10,6 @@ import {ChildUi} from "./pages/child-app/ChildUI.tsx";
 import {ParentUI} from "./pages/parent-app/ParentUI.tsx";
 import {RequestForm} from "./pages/child-app/RequestForm.tsx";
 import AddChild from "./pages/parent-app/AddChild.tsx";
-/*import ProtectedRoute from "./auth/ProtectedRoute";*/
 
 export default function App() {
     const options = [
@@ -39,16 +35,7 @@ export default function App() {
                 <Route path="/request-form" element={<RequestForm/>}/>
                 <Route path="/parent-ui" element={<ParentUI />}/>
                 <Route path='/add-child' element={<AddChild/>}/>
-                {/*<Route path="/" element={<WhoAreYou options={options} title={"Use app to ... ?"} orientation={"horizontal"} gap={35} headerTop={50} buttonsTop={150}/>} />*/}
                 <Route path="/forgot" element={<RestorePassword />} />
-                {/*<Route
-                    path="/dashboard"
-                    element={
-                        <ProtectedRoute>
-                            <Dashboard />
-                        </ProtectedRoute>
-                    }
-                />*/}
             </Routes>
         </AuthProvider>
     );

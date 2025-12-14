@@ -36,7 +36,7 @@ export default function WhoAreYou({
         typeof v === "number" ? `${v}px` : v;
 
     const handleSelect = (id: string) => {
-        setSelected(id);        // PASSES ESLINT — this is needed
+        setSelected(id);
         onSelect?.(id);
     };
 

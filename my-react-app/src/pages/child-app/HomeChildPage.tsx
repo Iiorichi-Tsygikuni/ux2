@@ -2,8 +2,8 @@ import React, { useState, useEffect } from 'react';
 import {Clock} from 'lucide-react';
 
 interface HomeChildPageProps {
-    totalTimeLimit: number; // Total time in minutes
-    initialTimeLeft: number; // Initial time left in minutes
+    totalTimeLimit: number;
+    initialTimeLeft: number;
 }
 
 export const HomeChildPage: React.FC<HomeChildPageProps> = ({
@@ -11,7 +11,6 @@ export const HomeChildPage: React.FC<HomeChildPageProps> = ({
                                                                 initialTimeLeft
                                                             }) => {
     const [timeLeft, setTimeLeft] = useState(initialTimeLeft * 60); // Convert to seconds
-/*    const [activeTab, setActiveTab] = useState('home');*/
 
     useEffect(() => {
         if (timeLeft > 0) {

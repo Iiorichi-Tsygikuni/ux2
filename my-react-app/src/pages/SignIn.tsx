@@ -4,27 +4,10 @@ import {TextField} from "../components/inputs/TextField.tsx";
 import {ProcessButton} from "../components/buttons/ProcessButton.tsx";
 
 export default function SignIn() {
-    //const { signIn } = useAuth();
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
-    //const [err, setErr] = useState<string | null>(null);
-    //const [loading, setLoading] = useState(false);
-
-/*    const submit = async (e: React.FormEvent) => {
-        e.preventDefault();
-        setErr(null);
-        setLoading(true);
-        try {
-            await signIn(email, password);
-        } catch (e: any) {
-            setErr(e.message || "Login failed");
-        } finally {
-            setLoading(false);
-        }
-    };*/
 
     return (
-        // hide on >=md so this file is mobile-only
         <div className="sm:hidden flex flex-col items-center justify-start bg-auth max-w-[680px] relative text-white">
 
 

@@ -65,7 +65,7 @@ export const Requests: React.FC = () => {
                 {requests.map((request) => (
                     <div
                         key={request.id}
-                        className="w-[300px] backdrop-blur-md p-5 cursor-pointer hover:bg-[grey] transition-all bg-blur border border-[white]"
+                        className="w-[300px] backdrop-blur-md p-5 cursor-pointer hover:bg-[grey] transition-all bg-blur border border-[white] pl-[5px]"
                         style={
                         {borderRadius:'10px'}
                         }
@@ -83,8 +83,8 @@ export const Requests: React.FC = () => {
                             </p>
                         </div>
                         <div className="flex items-center gap-3 ml-4">
-                            <span className="text-white text-base">{request.time}</span>
-                            <ChevronRight className="w-5 h-5 text-white/60" />
+                            <span className="text-[white] text-base">{request.time}</span>
+                            <ChevronRight className="w-5 h-5 text-[white]" />
                         </div>
                     </div>
                 ))}
